@@ -124,6 +124,7 @@
 .r3 .rec { padding: 80px 40px 40px; }
 .r3 .rec + .rec { padding: 40px 40px 80px; }
 .r3 .grid4 { gap: 16px; }
+.r3 .card:hover .card__title { text-decoration: none; }
 
 @media (max-width: 749px) {
   .r3 .sec, .r3 .sizing { padding: 48px 16px; }
