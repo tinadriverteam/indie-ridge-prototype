@@ -134,6 +134,8 @@
 .r3 .rec + .rec { padding: 40px 40px 80px; }
 .r3 .grid4 { gap: 16px; }
 .r3 .card:hover .card__title { text-decoration: none; }
+.r3 .card__media .card__alt { opacity: 0; transition: opacity .3s, transform .4s cubic-bezier(.32, .72, 0, 1); }
+.r3 .card__media:hover .card__alt { opacity: 1; }
 
 @media (max-width: 749px) {
   .r3 .sec, .r3 .sizing { padding: 48px 16px; }
