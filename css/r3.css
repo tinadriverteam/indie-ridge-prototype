@@ -21,7 +21,8 @@
 /* Product details */
 .r3 .details { gap: 0; }
 .r3 .details > .r3-badges + .title { margin-top: 16px; }
-.r3 .r3-supver { padding: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+.r3 .r3-supver { padding: 0; border: 0; background: none; font: inherit; line-height: 1.1; color: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.r3 .r3-supver:hover { color: var(--red); }
 .r3 .verrow { align-items: center; margin-top: 12px; }
 .r3 .verrow b { text-transform: uppercase; }
 .r3 .mg__badges { display: none; }
@@ -59,6 +60,9 @@
 .r3 .sib__img { width: 120px; height: 120px; }
 .r3 .r3-sib__type { font-size: 14px; }
 .r3 .sib .cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; }
+@media (hover: hover) and (min-width: 750px) {
+  .r3 .sib:hover .cta { color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+}
 .r3-pair { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .r3-pair::-webkit-scrollbar { display: none; }
 .r3-pair > * { flex: 0 0 100%; scroll-snap-align: start; }
