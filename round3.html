@@ -509,7 +509,7 @@ class Component extends DCLogic {
       pick: () => go(i)
     }));
     const DTABS = ['Product details', 'Size & fit', 'Reviews', 'Shipping & returns', 'Version notes', 'CE certification', 'Brand ethos'];
-    const dTab = this.state.dTab || 'Product details';
+    const dTab = this.state.dTab || this.props.dTab || 'Product details';
     const scrollTo = (i, smooth) => {
       const body = document.getElementById('dd-body'), sec = document.getElementById('dd-' + i);
       if (body && sec) body.scrollTo({ top: sec.offsetTop, behavior: smooth ? 'smooth' : 'auto' });
@@ -629,7 +629,7 @@ class Component extends DCLogic {
 }
 
 const q = new URLSearchParams(location.search);
-mountDC(Component, { vh: +q.get('vh') || undefined, mgallery: 'dots', details: 'drawer', gallery: 'grid', gender: q.get('gender') === 'womens' ? 'womens' : 'mens', drawer: q.get('drawer') === 'open' });
+mountDC(Component, { vh: +q.get('vh') || undefined, mgallery: 'dots', details: 'drawer', gallery: 'grid', gender: q.get('gender') === 'womens' ? 'womens' : 'mens', drawer: ['open', 'version'].includes(q.get('drawer')), dTab: q.get('drawer') === 'version' ? 'Version notes' : undefined });
 </script>
 <script src="js/overlays.js"></script>
 </body>
