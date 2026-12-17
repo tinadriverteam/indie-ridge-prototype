@@ -34,12 +34,7 @@
 .hp3 .r3-al--light { color: #ffffff; justify-self: start; align-self: flex-start; }
 .hp3 .hp-ante__go { right: auto; justify-content: flex-start; font-weight: 500; }
 
-@media (min-width: 750px) {
-  .r3-monly { display: none; }
-}
-
 @media (max-width: 749px) {
-  .r3-donly { display: none; }
   .hp3 .r3-al--light { color: #ffffff; }
 
   .hp3-tiles { padding: 48px 0; }
