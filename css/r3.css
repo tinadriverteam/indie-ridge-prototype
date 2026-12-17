@@ -72,6 +72,15 @@
 .r3-dots button.on { background: var(--text); }
 .r3 .r3-ship { text-align: center; font-size: 14px; font-weight: 700; }
 
+/* Drawer: Version notes (Figma Details-drawer-version-history) */
+.r3 .verinfo { gap: 16px; font-size: 14px; line-height: 1.4; letter-spacing: .01em; }
+.r3 .verinfo__cur { line-height: 1.4; }
+.r3 .verinfo__q { line-height: 1.1; letter-spacing: .02em; }
+.r3 .r3-vh { display: grid; gap: 16px; margin: 0; }
+.r3 .r3-vh div { display: grid; gap: 16px; }
+.r3 .r3-vh dt { padding: 8px 0; font-size: 13px; line-height: 19.5px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: var(--red); }
+.r3 .r3-vh dd { margin: 0; font-size: 14px; line-height: 22.4px; }
+
 /* Size & fit */
 .r3 .sizing { padding: 90px 40px; }
 .r3 .steps { gap: 16px; }
@@ -131,6 +140,9 @@
   .r3 .top { padding: 40px 16px 48px; }
   .r3 .pi { row-gap: 24px; }
   .r3-monly { display: block; }
+  .r3 .verinfo { gap: 8px; }
+  .r3 .verinfo__q { font-size: 14px; line-height: 1.4; }
+  .r3 #dd-4 { gap: 16px; padding-top: 8px; }
   .r3 .nh-ann { font-size: 11px; letter-spacing: .08em; }
   .r3 .nh--simple .nh-row { height: auto; padding: 4px 6px; }
   .r3 .nh-mleft, .r3 .nh-icons { gap: 4px; }
