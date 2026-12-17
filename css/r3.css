@@ -134,6 +134,9 @@
 .r3 .rec + .rec { padding: 40px 40px 80px; }
 .r3 .grid4 { gap: 16px; }
 .r3 .card:hover .card__title { text-decoration: none; }
+/* Badges (Figma Badge component): Waterproof solid, Ventilated outlined */
+.r3 .badge--dark { border: 2px solid var(--text); background: var(--text); color: #ffffff; }
+.r3 .card__badges .badge--dark { margin-left: auto; }
 .r3 .card__media .card__alt { opacity: 0; transition: opacity .3s, transform .4s cubic-bezier(.32, .72, 0, 1); }
 .r3 .card__media:hover .card__alt { opacity: 1; }
 

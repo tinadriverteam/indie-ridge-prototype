@@ -73,7 +73,7 @@ body { margin: 0; }
 <div class="{{mgwCls}}">
 <div class="mg" id="mg" role="region" aria-label="Product images" onScroll="{{mgScroll}}">
 <sc-for list="{{media}}" as="m" hint-placeholder-count="5"><div class="mg__slot">
-<sc-if value="{{m.first}}" hint-placeholder-val="{{no}}"><div class="badges mg__badges"><span class="badge badge--new">New</span><span class="badge badge--line">Waterproof</span></div></sc-if>
+<sc-if value="{{m.first}}" hint-placeholder-val="{{no}}"><div class="badges mg__badges"><span class="badge badge--new">New</span><span class="badge badge--dark">Waterproof</span></div></sc-if>
 <sc-if value="{{m.isImg}}" hint-placeholder-val="{{yes}}"><img src="{{m.src}}" alt="{{m.alt}}"></sc-if>
 <sc-if value="{{m.isVideo}}" hint-placeholder-val="{{no}}"><video src="assets/823301a05a85f42b1cc914fce7813278.mp4" poster="assets/a54b8d729277641a91ea0ccb166779bc.jpg" controls="" muted="" loop="" playsinline="" aria-label="The Crow on the bike"></video></sc-if>
 <span class="mg__count">{{m.count}}</span>
@@ -85,7 +85,7 @@ body { margin: 0; }
 </sc-if>
 
 <div class="details">
-<div class="badges r3-badges"><span class="badge badge--new">New</span><span class="badge badge--line">Waterproof</span></div>
+<div class="badges r3-badges"><span class="badge badge--new">New</span><span class="badge badge--dark">Waterproof</span></div>
 <h1 class="title">The Crow<sup><button type="button" class="r3-supver" aria-label="Version 7.1 notes" onClick="{{openVersion}}">7.1</button></sup></h1>
 <div class="d-row subrow"><p>{{subtitle}}</p><p>$195</p></div>
 <div class="d-row verrow"><b>Version 7.1</b><button type="button" class="link r3-vnotes" aria-haspopup="dialog" onClick="{{openVersion}}">v7.1 Version Notes</button></div>
@@ -521,7 +521,7 @@ class Component extends DCLogic {
     const isAcc = (this.props.details ?? 'drawer') === 'accordion', isGrid = (this.props.gallery ?? 'grid') === 'grid';
     const zoomItem = this.state.zoom != null ? list[this.state.zoom] : null;
     const GLOVE = 'Motorcycle Gloves';
-    const BN = { t: 'New', cls: 'badge badge--new' }, BW = { t: 'Waterproof', cls: 'badge badge--line' }, BV = { t: 'Ventilated', cls: 'badge badge--line' };
+    const BN = { t: 'New', cls: 'badge badge--new' }, BW = { t: 'Waterproof', cls: 'badge badge--dark' }, BV = { t: 'Ventilated', cls: 'badge badge--line' };
     const bisLink = (this.props.bis ?? 'link') === 'link';
     const openBis = () => { this.setState({ bisOpen: true }); setTimeout(() => { const f = document.getElementById('bis-email'); if (f) f.focus(); }, 0); };
     const closeBis = () => this.setState({ bisOpen: false });
