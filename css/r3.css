@@ -7,10 +7,12 @@
 .r3 .split .h1x, .r3 .faq .h1x, .r3 .r3-cmp .h1x { margin-top: 16px; }
 .r3-monly { display: none; }
 
-/* Arrow links: text and a bare chevron */
-.r3 .r3-al { gap: 8px; cursor: pointer; }
-.r3 .r3-al svg { flex: none; }
-.r3 .r3-al:hover { color: var(--red); }
+/* Arrow links (Figma "Arrow link"): text, then the chevron centered in a 32px box; desktop hover turns red and underlined */
+.r3 .r3-al { gap: 0; cursor: pointer; }
+.r3 .r3-al svg { flex: none; box-sizing: content-box; padding: 9px; }
+@media (hover: hover) and (min-width: 750px) {
+  .r3 .r3-al:hover { color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+}
 
 /* Header: Figma IR/Header/Desktop and IR/Header/Mobile */
 .r3 .nh-ann { min-height: 32px; padding: 6px 16px; }
