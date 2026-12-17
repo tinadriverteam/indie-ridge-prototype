@@ -12,6 +12,10 @@
 .r3 .r3-al svg { flex: none; }
 .r3 .r3-al:hover { color: var(--red); }
 
+/* Header: Figma IR/Header/Desktop and IR/Header/Mobile */
+.r3 .nh-ann { min-height: 32px; padding: 6px 16px; }
+.r3 .nh--simple .nh-row { height: 72px; }
+
 /* Product details */
 .r3 .details { gap: 0; }
 .r3 .details > .r3-badges + .title { margin-top: 16px; }
@@ -53,9 +57,13 @@
 .r3 .sib__img { width: 120px; height: 120px; }
 .r3 .r3-sib__type { font-size: 14px; }
 .r3 .sib .cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 8px; }
+.r3-pair { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.r3-pair::-webkit-scrollbar { display: none; }
+.r3-pair > * { flex: 0 0 100%; scroll-snap-align: start; }
+.r3-pair__ph { background: #9b9b9b; }
 .r3-dots { display: flex; justify-content: center; gap: 8px; }
-.r3-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
-.r3-dots i.on { background: var(--text); }
+.r3-dots button { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 50%; background: var(--line); cursor: pointer; }
+.r3-dots button.on { background: var(--text); }
 .r3 .r3-ship { text-align: center; font-size: 14px; font-weight: 700; }
 
 /* Size & fit */
@@ -102,7 +110,7 @@
 /* Editorial */
 .r3-ed { display: grid; grid-template-columns: 1fr 1fr; background: var(--grey); }
 .r3-ed__img { position: relative; min-height: 720px; overflow: hidden; }
-.r3-ed__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+.r3-ed__img video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
 .r3-ed__body { display: flex; flex-direction: column; justify-content: space-between; padding: 40px; }
 .r3-ed__body p:not(.eyebrow) { max-width: 294px; margin-top: 12px; font-size: 14px; line-height: 1.4; }
 
@@ -116,6 +124,13 @@
   .r3 .top { padding: 40px 16px 48px; }
   .r3 .pi { row-gap: 24px; }
   .r3-monly { display: block; }
+  .r3 .nh-ann { font-size: 11px; letter-spacing: .08em; }
+  .r3 .nh--simple .nh-row { height: auto; padding: 4px 6px; }
+  .r3 .nh-mleft, .r3 .nh-icons { gap: 4px; }
+  .r3 .nh-ib { width: 32px; height: 32px; }
+  .r3 .nh-menu .ic { width: 14px; height: 14px; }
+  .r3 .nh-logo svg { width: 40px; height: 40px; }
+  .r3 .nh-cbar a { font-size: 12px; font-weight: 700; letter-spacing: .08em; }
   .r3 .split { grid-template-columns: minmax(0, 1fr); row-gap: 24px; }
   .r3 .split .h1x, .r3 .faq .h1x, .r3 .r3-cmp .h1x { margin-top: 8px; }
 
