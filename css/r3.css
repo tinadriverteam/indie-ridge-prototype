@@ -155,7 +155,7 @@
 
   /* Arrow links and detail rows are red on mobile */
   .r3 .r3-al { color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
-  .r3 .dlink .sq { border-color: var(--red); color: var(--red); }
+  .r3 .dlink .sq, .r3 .dd__tab:not([aria-expanded="true"]) .sq { border-color: var(--red); color: var(--red); }
   .r3 .r3-vnotes, .r3 .r3-sg, .r3 .r3-notify .bis-link__btn, .r3 .sib .cta { color: var(--red); }
   .r3 .r3-supver { color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
 
